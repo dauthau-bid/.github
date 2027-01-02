@@ -23,7 +23,7 @@ Tra cứu và phân tích dữ liệu đấu thầu công Việt Nam: thông bá
 | Dùng Claude để tra cứu và phân tích gói thầu | [dauthau-skills](https://github.com/dauthau-bid/dauthau-skills) |
 | Nối dữ liệu vào phần mềm của bạn qua API hoặc MCP | [Tài liệu API](https://dauthau.bid/tai-lieu-api) |
 | Báo lỗi hoặc góp ý về bộ skill | [Issues](https://github.com/dauthau-bid/dauthau-skills/issues) |
-| Theo dõi tin sản phẩm và mẹo dự thầu | [LinkedIn](https://www.linkedin.com/company/dauthaubid) |
+| Theo dõi tin sản phẩm và mẹo dự thầu | [LinkedIn](https://www.linkedin.com/company/dauthaubid), [X](https://x.com/dauthaubid) |
 | Liên hệ | [dauthau.bid/lien-he](https://dauthau.bid/lien-he) |
 
 DauThau.bid helps suppliers search and analyse Vietnamese public procurement data. The [Claude skills](https://github.com/dauthau-bid/dauthau-skills) are open source under the MIT license.
